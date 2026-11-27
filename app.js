@@ -431,15 +431,15 @@
 // }
 
 
-// let browser = "chrome";
-// let device = "desktop";
+let browser = "chrome";
+let device = "desktop";
 
-// if (browser === "chrome" && device === "desktop") {
-//     console.log("full features enabled")
-// }else if (browser === "chrome" && device !== "desktop") {
-//     console.log("limited mobile features")
-// }else {
-//     console.log("please switch to chrome")
-// }
+if (browser === "chrome" && device === "desktop") {
+    console.log("full features enabled")
+}else if (browser === "chrome" && device !== "desktop") {
+    console.log("limited mobile features")
+}else {
+    console.log("please switch to chrome")
+}
 
 
