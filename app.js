@@ -8,9 +8,9 @@
 // }
 
 
-// let age = prompt("enter your age");
+// let hisage = prompt("enter your age");
 
-// if (age >= 18) {
+// if (hisage >= 18) {
 //     alert("you are an adult");
 // } else {
 //     alert("you are a minor");
@@ -30,7 +30,7 @@
 
 
 
-// let num = prompt("enter a number");
+// let oddnum = prompt("enter a number");
 
 // let evenNum = +prompt("enter a number");
 
@@ -62,38 +62,38 @@
 // }
 
 
-// let num1 = +prompt("Enter first number");
-// let num2 = +prompt("Enter second number");
+// let theirnum1 = +prompt("Enter first number");
+// let theirnum2 = +prompt("Enter second number");
 
-// if (num1 > num2) {
+// if (theirnum1 > theirnum2) {
 //     alert("First is larger")
 // } else {
 //     alert("Second is larger")
 // }
 
 
-// let num = +prompt("enter a number");
+// let theirnum = +prompt("enter a number");
 
 
-// if (num > 100) {
+// if (theirnum > 100) {
 //     alert("too big")
 // } else {
 //     alert("within range")
 // }
 
 
-// let score = +prompt("enter your score");
+// let theirscore = +prompt("enter your score");
 
-// if(score >= 50) {
+// if(theirscore >= 50) {
 // console.log("You passed")
 // } else {
 //     console.log("You Failed")
 // }
 
 
-// let temp = +prompt("Enter the temperature of your area");
+// let temp1 = +prompt("Enter the temperature of your area");
 
-// if (temp > 30) {
+// if (temp1 > 30) {
 //     alert("it is hot")
 // } else {
 //     alert("It is not hot")
@@ -111,9 +111,9 @@
 
 
 
-// let theirage = +prompt("enter your age");
+// let theirage1 = +prompt("enter your age");
 
-// if (theirage >= 60) {
+// if (theirage1 >= 60) {
 //     console.log("You are a senior citizen")
 // } else {
 // console.log("You are not a senior")
@@ -121,9 +121,9 @@
 
 
 
-// let username = prompt("Enter your name");
+// let username1 = prompt("Enter your name");
 
-// if (username === "Alice") {
+// if (username1 === "Alice") {
 //     alert("Hi, Alice!")
 // } else {
 //     alert("you are not Alice!")
@@ -148,9 +148,9 @@
 // }
 
 
-// let number = prompt("enter a number");
+// let number1 = prompt("enter a number");
 
-// if (number % 5 === 0) {
+// if (number1 % 5 === 0) {
 //     console.log("Divisible by 5")
 // } else {
 //     console.log("Not divisible by 5!")
@@ -230,12 +230,12 @@
 
 
 
-// let age = 30;
+// let theirage = 30;
 // let membership = ("premium member");
 
-// if (age >= 60 && membership === "premium member") {
+// if (theirage >= 60 && membership === "premium member") {
 // console.log("Senior Premium Discount!")
-// } else if (age >= 60) {
+// } else if (theirage >= 60) {
 //     console.log("Senior Discount")
 // } else if (membership === "premium member") {
 //     console.log("Premium Discount")
@@ -245,12 +245,12 @@
 
 
 
-// let login = false;
+// let login1 = false;
 // let emailverification = false;
 
-// if (login && emailverification) {
+// if (login1 && emailverification) {
 //     console.log("Access Granted!")
-// } else if (login || emailverification ) {
+// } else if (login1 || emailverification ) {
 //     console.log("Please verify your email!")
 // } else {
 //     console.log("Please login")
@@ -258,16 +258,16 @@
 
 
 
-// let age = prompt("enter your name");
+// let age1 = prompt("enter your name");
 // let country = prompt("enter your country");
 
-// let banned = false;
+// let banned1 = false;
 
-// if (age < 18 || age > 35) {
+// if (age1 < 18 || age1 > 35) {
 //     console.log("Not eligible, the age requirement does not met")
 // } else if(country !== "pakistan" || country !== "india") {
 //     console.log("You are not eligible because the country requirement does not met!")
-// } else if(banned) {
+// } else if(banned1) {
 //     console.log("you are banned!")
 // } else {
 //     console.log("Your are eligible for contest!")
@@ -372,7 +372,7 @@
 
 
 
-// let login = "loggedin";
+// let mylogin = "loggedin";
 // let banned = "banned";
 // let enroll = "enrolled";
 
@@ -431,15 +431,161 @@
 // }
 
 
-let browser = "chrome";
-let device = "desktop";
+// let browser = "chrome";
+// let device = "desktop";
 
-if (browser === "chrome" && device === "desktop") {
-    console.log("full features enabled")
-}else if (browser === "chrome" && device !== "desktop") {
-    console.log("limited mobile features")
-}else {
-    console.log("please switch to chrome")
-}
+// if (browser === "chrome" && device === "desktop") {
+//     console.log("full features enabled")
+// }else if (browser === "chrome" && device !== "desktop") {
+//     console.log("limited mobile features")
+// }else {
+//     console.log("please switch to chrome")
+// }
 
 
+
+// let speed = 45;
+
+// if (speed < 30) {
+//     console.log("Too slow!")
+// }else if (speed > 30 && speed < 60) {
+//     console.log("safe speed")
+// }else if (speed > 61 && speed < 100) {
+//     console.log("speeding")
+// }else{
+//     console.log("dangerously fast")
+// }
+
+
+// let days = 11;
+
+// if(days === 0) {
+//     console.log("$0 per day")
+// }else if(days >= 1 && days <= 5) {
+//     console.log("$1 per day ==> $", days * 1);
+// }else if (days >= 6 && days <= 10 ) {
+//     console.log("$2 per day ==> $", days * 2)
+// }else{
+//     console.log("$5 per day ==> $", days * 5 )
+// }
+
+
+// let age = prompt("enter your age");
+// let ticket = prompt("Is your ticket valid?")
+
+// if (age >= 18 && ticket === "valid") {
+//     alert("Access  granted")
+// }else{
+//     alert("access denied")
+// }
+// let age = 18;
+// let ticket = true;
+
+// if (age >= 18 && ticket) {
+//     console.log("Access granted")
+// }else {
+    // console.log("access denied")
+    // }
+
+
+// let battery = 80;
+
+// if (battery >= 80 && battery <=100) {
+//     console.log("Fully charged")
+// }else if (battery >=50 && battery <=79) {
+//     console.log("Good battery")
+// }else if(battery >=20 && battery <=49) {
+//     console.log("low battery")
+// }else {
+//     console.log("charge now")
+// }
+
+
+// let customertype = "student";
+// let age = 65;
+
+// if (customertype === "student") {
+//     console.log("You have 20% discount")
+// }else if (age > 60) {
+//     console.log("You can avail 30% discount!")
+// }else {
+//     console.log("you have 0% discount")
+// }
+// let customerType = prompt("Enter customer type (student/other)");
+// let age = Number(prompt("Enter your age"));
+
+// let discount;
+
+// if (customerType === "student") {
+//     discount = 20;
+// }
+// else if (age >= 60) {
+//     discount = 30;
+// }
+// else {
+//     discount = 0;
+// }
+
+// alert("Your discount is " + discount + "%");
+
+
+
+// let temp = 21;
+
+// if (temp < 10) {
+//     console.log("Heavy jacket")
+// }else if(temp >=10 && temp <= 20) {
+//     console.log("Sweater")
+// }else if(temp >=21 && temp <= 30) {
+//     console.log("T-shirt")
+// }else {
+//     console.log("Light Clothes")
+// }
+
+
+
+// let activitylevel = "sedentary";
+
+// if (activitylevel === "sedentary") {
+//     console.log("you need to drink 2L water")
+// }else if (activitylevel === "moderate") {
+//     console.log("you need to drink 2.5L water")
+// }else{
+//     console.log("you need to drink 3L water")
+// }
+
+
+
+// let sub1 = prompt("enter your marks for sub1");
+
+// let sub2 = prompt("enter your marks for sub2");
+
+// let sub3 = prompt("enter your marks for sub3");
+
+// if(sub1 >=40 &&  sub2 >=40 &&  sub3 >= 40) {
+//     console.log("Pass")
+// }else {
+//     console.log("fail")
+// }
+
+
+// let time = 6;
+
+// if (time >=6 && time <= 17) {
+//     console.log("Light mode")
+// }else {
+//     console.log("Dark mode")
+// }
+
+
+// let timeofday = 7;
+
+// if (timeofday >=6 && timeofday <=10) {
+//     console.log("Breakfast")
+// }else if (timeofday >=12 && timeofday <=14) {
+//     console.log("Lunch")
+// }else if (timeofday >=18 && timeofday <=21) {
+//     console.log("Dinner")
+// }else {
+//     console.log("Snack")
+// }
